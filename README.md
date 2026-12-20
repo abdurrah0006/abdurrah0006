@@ -1,134 +1,69 @@
-# Hi, I'm Abdur Rahman 👋
+# Hi, I’m Abdur Rahman
 
-### Full-Stack Web Developer | MERN Stack | UI/UX Design
+I’m a Computer Science student in Ajman, UAE. I build full-stack JavaScript apps, explore 3D interfaces and design in Figma.
 
-I'm a Computer Science student and aspiring software developer based in Ajman, UAE. I enjoy building responsive web applications, developing backend functionality, and designing intuitive user experiences.
+[Portfolio](https://abdurrah0006.github.io/) · [All projects](https://abdurrah0006.github.io/#/projects) · [Contact](https://abdurrah0006.github.io/#/contact)
 
-My primary focus is full-stack web development with the MERN stack. I also have experience with UI/UX design using Figma and enjoy exploring how thoughtful design and well-structured code work together to create better digital products.
+## Featured projects
 
-- 🎓 Studying Computer Science at London South Bank University, Ajman
-- 💻 Building full-stack web applications and interactive user interfaces
-- 🛠️ Working with React.js, Node.js, Express.js, and MongoDB
-- 🎨 Interested in UI/UX design, responsive interfaces, and usability
-- 🌱 Continuously improving my development skills through projects and practical learning
-- 🤝 Open to web development internships and suitable collaboration opportunities
+### [NivoraWatt](https://github.com/abdurrah0006/nivora-watt)
 
----
+NivoraWatt identifies unusual electricity use across buildings and estimates potential monthly savings in AED.
 
-## 🚀 Featured Projects
+[Open website](https://abdurrah0006.github.io/nivora-watt/) · [Read case study](https://abdurrah0006.github.io/#/projects/nivora-watt) · [View code](https://github.com/abdurrah0006/nivora-watt)
 
-### 🗂️ MiniCRM — Client Lead Management System
+### [CivilCard](https://github.com/abdurrah0006/civil-card)
 
-A full-stack application designed to organize and manage client enquiries.
+CivilCard is a trading card storefront with a 17-card catalogue, an interactive viewer and a checkout demo.
 
-**Features**
-- Administrator authentication and protected routes
-- Create, view, update, and delete leads
-- Search and filter leads by status
-- Notes and follow-up date management
-- Dashboard statistics
+[Open website](https://abdurrah0006.github.io/civil-card/) · [Read case study](https://abdurrah0006.github.io/#/projects/civil-card) · [View code](https://github.com/abdurrah0006/civil-card)
 
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Axios
+### [TeeLab](https://github.com/abdurrah0006/tee-lab)
 
-### 🛒 CivilCard — E-Commerce Web Application
+TeeLab is a 3D garment customiser for changing fabric colours, positioning artwork and exporting a design.
 
-An e-commerce application featuring product discovery and shopping functionality.
+[Open website](https://abdurrah0006.github.io/tee-lab/) · [Read case study](https://abdurrah0006.github.io/#/projects/tee-lab) · [View code](https://github.com/abdurrah0006/tee-lab)
 
-**Features**
-- Product browsing and search
-- Shopping cart functionality
-- JWT-based authentication
-- Backend routes and database integration
-- Order-related functionality
+### [Mini CRM](https://github.com/abdurrah0006/mini-crm)
 
-**Tech Stack:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB
+Mini CRM tracks leads, notes and follow-ups with a dashboard for reviewing the sales pipeline.
 
-### 🌐 MyPortfolio — Developer Portfolio
+[Open website](https://abdurrah0006.github.io/mini-crm/) · [Read case study](https://abdurrah0006.github.io/#/projects/mini-crm) · [View code](https://github.com/abdurrah0006/mini-crm)
 
-A personal portfolio designed to showcase development projects, skills, and professional experience.
+### [Messenger Chat](https://github.com/abdurrah0006/messenger-chat)
 
-**Features**
-- Responsive layouts
-- Reusable React components
-- Interactive visual elements
-- Animations and project presentation
+Messenger Chat brings private conversations, group messages and notifications into one real-time inbox.
 
-**Tech Stack:** React.js, JavaScript, CSS, Framer Motion, Spline
+[Open website](https://abdurrah0006.github.io/messenger-chat/) · [Read case study](https://abdurrah0006.github.io/#/projects/messenger-chat) · [View code](https://github.com/abdurrah0006/messenger-chat)
 
-### 🐾 PetConnect — Pet Community Platform
+### [Abdur Rahman Portfolio](https://github.com/abdurrah0006/abdurrah0006.github.io)
 
-A social platform concept for pet owners to connect and share content.
+My portfolio brings live projects, case studies and earlier site versions together in a React and Three.js website.
 
-**Planned and developed functionality varies by implementation; consult the repository for the current feature set.**
+[Open website](https://abdurrah0006.github.io/) · [Read case study](https://abdurrah0006.github.io/#/projects/portfolio) · [View code](https://github.com/abdurrah0006/abdurrah0006.github.io)
 
-**Project Focus:** User profiles, posts, comments, likes, and following other users.
+## What I work with
 
-**Tech Stack:** MongoDB, Express.js, React.js, Node.js
+React · JavaScript · Node.js · Express · MongoDB · Socket.IO · Three.js · Figma
 
-### ☕ MrBean Café — Business Website
+## More to explore
 
-A responsive café website focused on presenting menu items, services, and essential business information.
+[Mini Projects](https://abdurrah0006.github.io/mini-projects/) · [Clocks Collection](https://abdurrah0006.github.io/clocks-collection/) · [Portfolio V1](https://abdurrah0006.github.io/V1/) · [Portfolio V2](https://abdurrah0006.github.io/V2/)
 
-**Project Focus:** Responsive layouts, business presentation, and user experience.
+<details><summary>About this profile repository</summary>
 
-**Tech Stack:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB
+[Live site](https://abdurrah0006.github.io/abdurrah0006/) · [Case study](https://abdurrah0006.github.io/#/projects/github-profile)
 
----
+My GitHub profile connects a short professional introduction with six featured projects and live demos. The companion directory uses `Markdown` · `GitHub` · `HTML` · `CSS`. It includes the six projects above with screenshots, source links and case studies.
 
-## 💻 Tech Stack
+From the repository root, serve the site with Python 3.
 
-### Frontend
-HTML5 · CSS3 · JavaScript · React.js · Bootstrap · Tailwind CSS
+```sh
+python -m http.server 5500 --directory "showcase"
+```
 
-### Backend
-Node.js · Express.js · REST APIs · JWT Authentication
+Open [localhost:5500](http://localhost:5500/) in a browser.
 
-### Databases
-MongoDB · PostgreSQL
+![GitHub Profile preview](screenshots/cover.webp)
 
-### UI/UX Design
-Figma · Wireframing · Responsive Design · Interface Design
-
-### Tools
-Git · GitHub · Visual Studio Code
-
-### Currently Exploring
-Java · Blockchain Fundamentals · Ethereum Development
-
----
-
-## 💼 Professional Experience
-
-I've completed internships involving web development, MERN stack development, and UI/UX design.
-
-- **Future Intern** — Full-Stack Development
-- **Skillfied Mentor** — MERN Stack Development
-- **CodeAlpha** — Full-Stack Web Development
-- **SyntecxHub** — UI/UX Design
-
-These experiences gave me opportunities to apply technical concepts through practical projects and strengthen my understanding of the development and design workflow.
-
----
-
-## 🎯 Current Goals
-
-- Strengthen my full-stack development fundamentals
-- Build maintainable, well-documented web applications
-- Improve application architecture and API development
-- Develop better testing and debugging practices
-- Create more polished and accessible user interfaces
-- Contribute to meaningful software projects
-
----
-
-## 🌐 Connect With Me
-
-- **Portfolio:** [abdurrah0006.github.io](https://abdurrah0006.github.io/)
-- **LinkedIn:** [linkedin.com/in/abdurrah0006](https://www.linkedin.com/in/abdurrah0006)
-- **GitHub:** [github.com/abdurrah0006](https://github.com/abdurrah0006)
-
-I'm always interested in learning, building, and connecting with people who enjoy creating useful digital products.
-
----
-
-*Building, learning, and improving one project at a time.*
+</details>
