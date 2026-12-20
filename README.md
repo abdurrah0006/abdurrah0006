@@ -6,12 +6,6 @@ I’m a Computer Science student in Ajman, UAE. I build full-stack JavaScript ap
 
 ## Featured projects
 
-### [NivoraWatt](https://github.com/abdurrah0006/nivora-watt)
-
-NivoraWatt identifies unusual electricity use across buildings and estimates potential monthly savings in AED.
-
-[Open website](https://abdurrah0006.github.io/nivora-watt/) · [Read case study](https://abdurrah0006.github.io/#/projects/nivora-watt) · [View code](https://github.com/abdurrah0006/nivora-watt)
-
 ### [CivilCard](https://github.com/abdurrah0006/civil-card)
 
 CivilCard is a trading card storefront with a 17-card catalogue, an interactive viewer and a checkout demo.
@@ -35,6 +29,12 @@ Mini CRM tracks leads, notes and follow-ups with a dashboard for reviewing the s
 Messenger Chat brings private conversations, group messages and notifications into one real-time inbox.
 
 [Open website](https://abdurrah0006.github.io/messenger-chat/) · [Read case study](https://abdurrah0006.github.io/#/projects/messenger-chat) · [View code](https://github.com/abdurrah0006/messenger-chat)
+
+### [PetConnect](https://github.com/abdurrah0006/pet-connect)
+
+PetConnect gives pet owners a place to share photos, discuss posts and follow other owners.
+
+[Open website](https://abdurrah0006.github.io/pet-connect/) · [Read case study](https://abdurrah0006.github.io/#/projects/pet-connect) · [View code](https://github.com/abdurrah0006/pet-connect)
 
 ### [Abdur Rahman Portfolio](https://github.com/abdurrah0006/abdurrah0006.github.io)
 
