@@ -66,4 +66,6 @@ Open [localhost:5500](http://localhost:5500/) in a browser.
 
 ![GitHub Profile preview](screenshots/cover.webp)
 
+![Featured apps in the profile directory](screenshots/view-1.webp)
+
 </details>
